@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-key="home_title">عن الشركة - LOVING HOMES · فندق الكلاب الفاخر</title>
+  <meta name="description" data-key="home_description" content="تعرف على LOVING HOMES - فندق الكلاب الفاخر في هونج كونج">
+  
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="loader">
+    <div class="loader-content">
+      <i class="fas fa-dog"></i>
+      <p data-key="loader_text">جاري التحميل...</p>
+    </div>
+  </div>
+
+  <button class="scroll-top" aria-label="العودة للأعلى" data-key="scroll_top_aria">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <!-- Fixed Header Buttons -->
+  <button class="theme-toggle" id="themeToggle" aria-label="تبديل الوضع الداكن/الفاتح">
+    <i class="fas fa-moon"></i>
+  </button>
+  <button class="accessibility-toggle" id="accessibilityToggle" aria-label="إمكانية الوصول">
+    <i class="fas fa-universal-access"></i>
+</button>
+
+  <div class="container">
+    <!-- Header -->
+    <header class="header">
+      <button class="mobile-menu-btn" aria-label="فتح القائمة" data-key="open_menu_aria">
+        <i class="fas fa-bars"></i>
+      </button>
+      
+      <div class="logo-area">
+        <a href="index.html" class="logo-placeholder" style="text-decoration: none;">
+          <i class="fas fa-dog"></i>
+          <span data-key="logo_text">LOVING HOMES</span>
+        </a>
+        <div class="logo-bath">
+          <img src="images/logo.png" alt="شعار LOVING HOMES" class="logo-img">
+        </div>
+      </div>
+      
+      <div class="main-title">
+        <h1><a href="index.html" style="text-decoration: none; color: inherit;" data-key="logo_text_h1">LOVING HOMES</a></h1>
+      </div>
+      
+<nav class="navbar">
+        <ul>
+          <li><a href="index.html" data-key="nav_home">الرئيسية</a></li>
+          <li><a href="services.html" data-key="nav_services">الخدمات</a></li>
+          <li><a href="packages.html" data-key="nav_packages">الباقات</a></li>
+          <li><a href="contact.html" data-key="nav_contact">اتصل بنا</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- About Section -->
+    <section class="forest-showcase reveal" id="about">
+      <div class="forest-desc">
+        <h2><i class="fas fa-tree"></i> <span data-key="welcome_title">اهلا بك في LOVING HOMES</span></h2>
+        <div class="feature-tags">
+          <span><i class="fas fa-shield-dog"></i> <span data-key="feature_vet">بيطري 24 ساعة</span></span>
+          <span><i class="fas fa-paw"></i> <span data-key="feature_cam">مراقبة حية</span></span>
+          <span><i class="fas fa-leaf"></i> <span data-key="feature_pasture">مراعي خارجية آمنة</span></span>
+          <span><i class="fas fa-dog"></i> <span data-key="feature_grass">مساحة عشب خاصة</span></span>
+          <span><i class="fas fa-tree"></i> <span data-key="feature_forest">التمشية في الغابات</span></span>
+          <span><i class="fas fa-home"></i> <span data-key="feature_playpen">حظيرة لعب داخلية</span></span>
+        </div>
+        <p style="font-size:1.4rem; margin-top:20px;" data-key="vet_desc">جميع الكلاب تحت الرعاية البيطرية 24/7 وكاميرات مراقبة.</p>
+      </div>
+      
+      <div class="image-bath-area">
+        <div class="bath-slot" onclick="openLightbox(0)">
+          <img src="images/forest-walk.jpg" alt="تمشية في الغابة" class="bath-img">
+          <p><i class="fas fa-tree"></i> <span data-key="forest_walk">تمشية في الغابة</span></p>
+          <small data-key="forest_desc">استكشاف الطبيعة الخلابة</small>
+        </div>
+        <div class="bath-slot" onclick="openLightbox(1)">
+          <img src="images/pasture.jpg" alt="مرعى خارجي آمن" class="bath-img">
+          <p><i class="fas fa-field"></i> <span data-key="safe_pasture">مرعى خارجي آمن</span></p>
+          <small data-key="pasture_desc">مساحات خضراء واسعة</small>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Details -->
+    <section class="facilities reveal">
+<h2 class="section-title"><i class="fas fa-building"></i> <span data-key="about_us">من نحن</span></h2>
+      <div class="facility-grid">
+        <div class="facility-card">
+          <i class="fas fa-heart"></i>
+          <h3 data-key="care_title">رعاية وحب وعناية</h3>
+          <p data-key="care_desc">نقدم أفضل رعاية لأحبائك مع حب وشغف. فريق متخصص يعامل كل كلب كأنه فرد من العائلة.</p>
+          <div class="card-footer">
+            <span><i class="fas fa-check-circle"></i> <span data-key="dogs_count">500+ كلب</span></span>
+            <span><i class="fas fa-star"></i> <span data-key="stars_rating">5 نجوم</span></span>
+          </div>
+        </div>
+        <div class="facility-card">
+          <i class="fas fa-certificate"></i>
+          <h3 data-key="experience_title">خبرة معتمدة دولياً</h3>
+          <p data-key="experience_desc">فريق طبي متخصص ومعتمد من المنظمات الدولية للعناية بالحيوانات الأليفة.</p>
+          <div class="card-footer">
+            <span><i class="fas fa-check-circle"></i> <span data-key="certificates">10+ شهادات</span></span>
+            <span><i class="fas fa-globe"></i> <span data-key="global">عالمي</span></span>
+          </div>
+        </div>
+        <div class="facility-card">
+          <i class="fas fa-award"></i>
+          <h3 data-key="quality_title">جودة عالمية المستوى</h3>
+          <p data-key="quality_desc">مرافق حاصلة على شهادات الجودة الدولية وأفضل معايير النظافة والسلامة.</p>
+          <div class="card-footer">
+            <span><i class="fas fa-check-circle"></i> ISO 9001</span>
+            <span><i class="fas fa-trophy"></i> <span data-key="award">جائزة 2024</span></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats -->
+    <div class="extra-features reveal">
+      <span class="extra-feature"><i class="fas fa-paw"></i> <span data-key="stat_dogs">500+ كلب سعيد</span></span>
+      <span class="extra-feature"><i class="fas fa-calendar-alt"></i> <span data-key="stat_years">5 سنوات خبرة</span></span>
+      <span class="extra-feature"><i class="fas fa-heart"></i> <span data-key="stat_satisfaction">100% رضا</span></span>
+      <span class="extra-feature"><i class="fas fa-clock"></i> <span data-key="stat_service">24/7 خدمة</span></span>
+      <span class="extra-feature"><i class="fas fa-user-md"></i> <span data-key="stat_vets">10 أطباء بيطريين</span></span>
+      <span class="extra-feature"><i class="fas fa-home"></i> <span data-key="stat_rooms">50 غرفة فاخرة</span></span>
+    </div>
+
+    <!-- Gallery -->
+    <div class="services-gallery reveal">
+      <div class="gallery-item" onclick="openLightbox(0)">
+        <img src="images/spa.jpg" alt="صالة الحلاقة والمنتجع">
+        <div class="gallery-caption">
+          <i class="fas fa-cut"></i>
+          <h4 data-key="grooming_title">صالة الحلاقة والمنتجع</h4>
+          <p data-key="grooming_desc">جلسات حلاقة احترافية ومساج استرخائي</p>
+        </div>
+      </div>
+      <div class="gallery-item" onclick="openLightbox(1)">
+        <img src="images/vip-room.jpg" alt="غرف VIP">
+        <div class="gallery-caption">
+          <i class="fas fa-bed"></i>
+          <h4 data-key="vip_title">غرف VIP فاخرة</h4>
+          <p data-key="vip_desc">تدفئة أرضية وتلفزيون وكاميرات مراقبة</p>
+        </div>
+      </div>
+      <div class="gallery-item" onclick="openLightbox(2)">
+        <img src="images/playpen.jpg" alt="حظيرة لعب">
+        <div class="gallery-caption">
+          <i class="fas fa-futbol"></i>
+          <h4 data-key="playpen_title">حظيرة لعب داخلية</h4>
+          <p data-key="playpen_desc">ألعاب تفاعلية ومساحات آمنة</p>
+        </div>
+      </div>
+      <div class="gallery-item" onclick="openLightbox(3)">
+        <img src="images/shuttle.jpg" alt="خدمة التوصيل">
+        <div class="gallery-caption">
+          <i class="fas fa-shuttle-van"></i>
+          <h4 data-key="shuttle_title">خدمة التوصيل</h4>
+          <p data-key="shuttle_desc">سيارات مجهزة بالكامل للكلاب</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h3><i class="fas fa-dog"></i> <span data-key="logo_text_footer">LOVING HOMES</span></h3>
+          <p data-key="footer_desc">فندق الكلاب الفاخر في هونج كونج، نقدم أفضل رعاية لأحبائك.</p>
+          <div class="social-links">
+            <a href="#" aria-label="فيسبوك"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="تويتر"><i class="fab fa-twitter"></i></a>
+            <a href="#" aria-label="انستغرام"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="يوتيوب"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+        
+        <div class="footer-section">
+          <h4><i class="fas fa-link"></i> <span data-key="footer_links_title">روابط سريعة</span></h4>
+          <ul>
+            <li><a href="index.html"><i class="fas fa-chevron-left"></i> <span data-key="nav_home_footer">الرئيسية</span></a></li>
+            <li><a href="services.html"><i class="fas fa-chevron-left"></i> <span data-key="nav_services_footer">الخدمات</span></a></li>
+            <li><a href="packages.html"><i class="fas fa-chevron-left"></i> <span data-key="nav_packages_footer">الباقات</span></a></li>
+            <li><a href="contact.html"><i class="fas fa-chevron-left"></i> <span data-key="nav_contact_footer">اتصل بنا</span></a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-section">
+          <h4><i class="fas fa-phone-alt"></i> <span data-key="footer_contact_title">معلومات الاتصال</span></h4>
+          <p><i class="fas fa-map-marker-alt"></i> <span data-key="footer_address">هونج كونج — حي الغابات</span></p>
+          <p><i class="fas fa-clock"></i> <span data-key="footer_hours">24 ساعة طوال أيام الأسبوع</span></p>
+          <p><i class="fas fa-phone"></i> <span data-key="footer_phone">+852 9876 5432</span></p>
+          <p><i class="fas fa-envelope"></i> <span data-key="footer_email">info@lovinghomes.hk</span></p>
+        </div>
+        
+      
+      <div class="footer-bottom">
+        <p><span data-key="footer_copyright">جميع الحقوق محفوظة © 2026 LOVING HOMES</span> | <span data-key="footer_design">تصميم وتطوير بواسطة فريق LOVING HOMES</span></p>
+      </div>
+    </footer>
+
+    <div class="attribution">
+      <p><i class="fas fa-universal-access"></i> <span data-key="attribution_text">واجهة متاحة</span> · تباين عالٍ · تصميم متجاوب</p>
+      <p><i class="fas fa-map-pin"></i> <span data-key="footer_address_short">هونج كونج — حي الغابات</span> · 24 <span data-key="hours">ساعة</span>: +852 9876 5432</p>
+    </div>
+  </div>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox" id="lightbox" onclick="closeLightbox()">
+    <span class="lightbox-close" onclick="closeLightbox()">&times;</span>
+    <img class="lightbox-content" id="lightbox-img">
+    <div class="lightbox-caption" id="lightbox-caption"></div>
+  </div>
+
+  <!-- Accessibility Panel -->
+  <div class="accessibility-panel" id="accessibilityPanel">
+    <div class="accessibility-header">
+      <h3><i class="fas fa-universal-access"></i> <span data-key="access_panel_title">إمكانية الوصول</span></h3>
+      <button class="accessibility-close" id="accessibilityClose" aria-label="إغلاق">&times;</button>
+    </div>
+    <div class="accessibility-options">
+      <!-- Font Size -->
+      <div class="access-option">
+        <label><i class="fas fa-text-height"></i> <span data-key="access_font_size">حجم الخط</span></label>
+        <div class="font-size-controls">
+          <button class="font-btn" id="decreaseFont" aria-label="تصغير الخط">-</button>
+          <span id="fontSizeDisplay">100%</span>
+          <button class="font-btn" id="increaseFont" aria-label="تكبير الخط">+</button>
+        </div>
+      </div>
+      
+      <!-- Language Toggle -->
+      <div class="access-option">
+        <label><i class="fas fa-language"></i> <span data-key="access_language">اللغة</span></label>
+        <div class="language-toggle">
+          <button class="lang-btn active" id="langAR" data-lang="ar"><span data-key="access_lang_ar">عربي</span></button>
+          <button class="lang-btn" id="langEN" data-lang="en"><span data-key="access_lang_en">English</span></button>
+        </div>
+      </div>
+      
+      <!-- Reset All -->
+      <div class="access-option">
+        <button class="reset-btn" id="resetAccessibility">
+          <i class="fas fa-redo"></i> <span data-key="access_reset">إعادة تعيين</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

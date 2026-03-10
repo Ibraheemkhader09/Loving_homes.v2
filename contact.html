@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-key="contact_page_title">اتصل بنا - LOVING HOMES · فندق الكلاب الفاخر</title>
+  <meta name="description" data-key="contact_page_description" content="تواصل مع فندق الكلاب LOVING HOMES - حجز واستفسارات">
+  
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="loader">
+    <div class="loader-content">
+      <i class="fas fa-dog"></i>
+      <p data-key="loader_text">جاري التحميل...</p>
+    </div>
+  </div>
+
+  <button class="scroll-top" aria-label="العودة للأعلى" data-key="scroll_top_aria">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <div class="container">
+    <!-- Header -->
+    <header class="header">
+      <button class="mobile-menu-btn" aria-label="فتح القائمة" data-key="open_menu_aria">
+        <i class="fas fa-bars"></i>
+      </button>
+      <button class="theme-toggle" id="themeToggle" aria-label="تبديل الوضع الداكن/الفاتح">
+        <i class="fas fa-moon"></i>
+      </button>
+      <button class="accessibility-toggle" id="accessibilityToggle" aria-label="إمكانية الوصول">
+        <i class="fas fa-universal-access"></i>
+      </button>
+      
+      <div class="logo-area">
+        <a href="index.html" class="logo-placeholder" style="text-decoration: none;">
+          <i class="fas fa-dog"></i>
+          <span data-key="logo_text">LOVING HOMES</span>
+        </a>
+        <div class="logo-bath">
+          <img src="images/logo.png" alt="شعار LOVING HOMES" class="logo-img">
+        </div>
+      </div>
+      
+      <div class="main-title">
+        <h1><a href="index.html" style="text-decoration: none; color: inherit;" data-key="logo_text_h1">LOVING HOMES</a></h1>
+      </div>
+      
+      <nav class="navbar">
+        <ul>
+          <li><a href="index.html" data-key="nav_home">الرئيسية</a></li>
+          <li><a href="services.html" data-key="nav_services">الخدمات</a></li>
+          <li><a href="packages.html" data-key="nav_packages">الباقات</a></li>
+          <li><a href="contact.html" data-key="nav_contact">اتصل بنا</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Contact Section -->
+    <section class="contact-block reveal" id="contact">
+<div class="map-bath" onclick="openLightbox(0)">
+        <img src="images/hk-map.png" alt="خريطة هونج كونج" class="map-img">
+        <div class="map-label">
+          <i class="fas fa-map-pin"></i> <span data-key="map_label">موقعنا: حي الغابات، هونج كونج</span>
+        </div>
+      </div>
+      
+      <div class="form-bath">
+        <h3><i class="fas fa-envelope"></i> <span data-key="form_title">اطلب حجز أو استفسار</span></h3>
+        <form id="contactForm">
+          <div class="form-group">
+            <label for="name"><i class="fas fa-user"></i> <span data-key="form_name_label">الاسم الكامل</span></label>
+            <input type="text" id="name" placeholder="أدخل اسمك" aria-label="الاسم" data-key="form_name_placeholder" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="phone"><i class="fas fa-phone"></i> <span data-key="form_phone_label">رقم الهاتف</span></label>
+            <input type="tel" id="phone" placeholder="أدخل رقم الهاتف" aria-label="رقم الهاتف" data-key="form_phone_placeholder" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="email"><i class="fas fa-envelope"></i> <span data-key="form_email_label">البريد الإلكتروني</span></label>
+            <input type="email" id="email" placeholder="أدخل البريد الإلكتروني" aria-label="البريد الإلكتروني" data-key="form_email_placeholder" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="petType"><i class="fas fa-paw"></i> <span data-key="form_pet_label">نوع الحيوان</span></label>
+            <select id="petType" aria-label="نوع الحيوان" required>
+              <option value="" data-key="form_pet_select">اختر نوع الحيوان</option>
+              <option value="صغير" data-key="form_pet_small">كلب صغير (أقل من 10 كجم)</option>
+              <option value="متوسط" data-key="form_pet_medium">كلب متوسط (10-25 كجم)</option>
+              <option value="كبير" data-key="form_pet_large">كلب كبير (أكثر من 25 كجم)</option>
+              <option value="قط" data-key="form_pet_cat">قطة</option>
+              <option value="اخرى" data-key="form_pet_other">حيوان آخر</option>
+            </select>
+          </div>
+          
+          <div class="form-group">
+            <label for="date"><i class="fas fa-calendar-alt"></i> <span data-key="form_date_label">تاريخ الإقامة</span></label>
+            <input type="date" id="date" aria-label="تاريخ الإقامة" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="package"><i class="fas fa-gem"></i> <span data-key="form_package_label">الباقة المطلوبة</span></label>
+            <select id="package" aria-label="الباقة">
+              <option value="" data-key="form_package_select">اختر الباقة (اختياري)</option>
+              <option value="المميزة" data-key="pkg_premium_title">الباقة المميزة</option>
+              <option value="الكلاسيكية" data-key="pkg_classic_title">الباقة الكلاسيكية</option>
+              <option value="اليوم" data-key="pkg_day_title">باقة اليوم</option>
+              <option value="مخصصة" data-key="form_package_custom">باقة مخصصة</option>
+            </select>
+          </div>
+          
+          <div class="form-group">
+            <label for="message"><i class="fas fa-comment"></i> <span data-key="form_message_label">ملاحظات إضافية</span></label>
+            <textarea id="message" rows="4" placeholder="احتياجات خاصة أو استفسار عن حزم مخصصة" data-key="form_message_placeholder"></textarea>
+          </div>
+          
+          <button type="submit"><i class="fas fa-paper-plane"></i> <span data-key="form_submit">إرسال الطلب</span></button>
+        </form>
+        
+        <!-- Success Message -->
+        <div class="form-success" id="successMessage">
+          <i class="fas fa-check-circle"></i>
+          <h4 data-key="form_success_title">تم إرسال طلبك بنجاح!</h4>
+          <p data-key="form_success_msg">شكراً لتواصلك معنا. سنقوم بالرد خلال 24 ساعة.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Info Cards -->
+    <section class="facilities reveal">
+      <h2 class="section-title"><i class="fas fa-info-circle"></i> <span data-key="contact_info_title">معلومات الاتصال</span></h2>
+      <div class="facility-grid">
+        <div class="facility-card">
+          <i class="fas fa-phone-alt"></i>
+          <h3 data-key="contact_phone_title">الهاتف</h3>
+          <p>+852 9876 5432</p>
+          <p>+852 9876 5433</p>
+          <small data-key="contact_phone_note">متاح 24 ساعة</small>
+        </div>
+        <div class="facility-card">
+          <i class="fas fa-map-marker-alt"></i>
+          <h3 data-key="contact_location_title">الموقع</h3>
+          <p data-key="contact_location1">هونج كونج — حي الغابات</p>
+          <p data-key="contact_location2">شارع السلام، مبنى 123</p>
+          <small data-key="contact_location_note">بجانب حديقة الغابات</small>
+        </div>
+        <div class="facility-card">
+          <i class="fas fa-clock"></i>
+          <h3 data-key="contact_hours_title">ساعات العمل</h3>
+          <p data-key="contact_hours1">24 ساعة / 7 أيام</p>
+          <p data-key="contact_hours2">الاستقبال: 24/7</p>
+          <small data-key="contact_hours_note">الزيارات: 9ص - 8م</small>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Methods -->
+    <div class="extra-features reveal">
+      <a href="https://wa.me/85298765432" class="extra-feature" style="text-decoration: none; color: inherit;">
+        <i class="fab fa-whatsapp"></i> <span data-key="contact_whatsapp">واتساب</span>
+      </a>
+      <a href="mailto:info@lovinghomes.hk" class="extra-feature" style="text-decoration: none; color: inherit;">
+        <i class="fas fa-envelope"></i> <span data-key="contact_email">البريد الإلكتروني</span>
+      </a>
+      <a href="tel:+85298765432" class="extra-feature" style="text-decoration: none; color: inherit;">
+        <i class="fas fa-phone"></i> <span data-key="contact_call">اتصل الآن</span>
+      </a>
+      <a href="#" class="extra-feature" style="text-decoration: none; color: inherit;">
+        <i class="fab fa-facebook-messenger"></i> <span data-key="contact_messenger">ماسنجر</span>
+      </a>
+    </div>
+
+    <!-- FAQ Section -->
+    <section class="faq-section reveal" id="faq">
+      <h2 class="section-title"><i class="fas fa-question-circle"></i> <span data-key="faq_title">الأسئلة الشائعة</span></h2>
+      <div class="faq-grid">
+        <div class="faq-item">
+          <h3><i class="fas fa-clock"></i> <span data-key="faq1_q">ما هي ساعات العمل؟</span></h3>
+          <p data-key="faq1_a">نعمل على مدار 24 ساعة طوال أيام الأسبوع لاستقبال الكلاب. خدمة الاستقبال متاحة طوال اليوم.</p>
+        </div>
+        <div class="faq-item">
+          <h3><i class="fas fa-calendar-check"></i> <span data-key="faq2_q">كيف أحجز موعداً؟</span></h3>
+          <p data-key="faq2_a">يمكنك الحجز من خلال ملء نموذج الاتصال في هذه الصفحة، أو الاتصال بنا مباشرة على الرقم المذكور.</p>
+        </div>
+        <div class="faq-item">
+          <h3><i class="fas fa-utensils"></i> <span data-key="faq3_q">هل توفرون الطعام للكلاب؟</span></h3>
+          <p data-key="faq3_a">نعم، نوفر وجبات متوازنة ومخصصة لكل كلب حسب احتياجاته.</p>
+        </div>
+        <div class="faq-item">
+          <h3><i class="fas fa-user-md"></i> <span data-key="faq4_q">هل يوجد طبيب بيطري؟</span></h3>
+          <p data-key="faq4_a">نعم، يتوفر طبيب بيطري على مدار 24 ساعة لجميع الحالات الطارئة والرعاية الصحية.</p>
+        </div>
+        <div class="faq-item">
+          <h3><i class="fas fa-video"></i> <span data-key="faq5_q">هل أستطيع مراقبة كلبي؟</span></h3>
+          <p data-key="faq5_a">نعم، يمكنك مراقبة كلبك في أي وقت من خلال تطبيق الهاتف الخاص بنا.</p>
+        </div>
+        <div class="faq-item">
+          <h3><i class="fas fa-car"></i> <span data-key="faq6_q">هل توفرون خدمة التوصيل؟</span></h3>
+          <p data-key="faq6_a">نعم، نوفر خدمة توصيل مجانية للكلاب من وإلى الفندق داخل هونج كونج.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h3><i class="fas fa-dog"></i> <span data-key="logo_text_footer">LOVING HOMES</span></h3>
+          <p data-key="footer_desc">فندق الكلاب الفاخر في هونج كونج، نقدم أفضل رعاية لأحبائك.</p>
+          <div class="social-links">
+            <a href="#" aria-label="فيسبوك"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="تويتر"><i class="fab fa-twitter"></i></a>
+            <a href="#" aria-label="انستغرام"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="يوتيوب"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+        
+        <div class="footer-section">
+          <h4><i class="fas fa-link"></i> <span data-key="footer_links_title">روابط سريعة</span></h4>
+          <ul>
+            <li><a href="index.html"><i class="fas fa-chevron-left"></i> <span data-key="nav_home_footer">الرئيسية</span></a></li>
+            <li><a href="services.html"><i class="fas fa-chevron-left"></i> <span data-key="nav_services_footer">الخدمات</span></a></li>
+            <li><a href="packages.html"><i class="fas fa-chevron-left"></i> <span data-key="nav_packages_footer">الباقات</span></a></li>
+            <li><a href="contact.html"><i class="fas fa-chevron-left"></i> <span data-key="nav_contact_footer">اتصل بنا</span></a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-section">
+          <h4><i class="fas fa-phone-alt"></i> <span data-key="footer_contact_title">معلومات الاتصال</span></h4>
+          <p><i class="fas fa-map-marker-alt"></i> <span data-key="footer_address">هونج كونج — حي الغابات</span></p>
+          <p><i class="fas fa-clock"></i> <span data-key="footer_hours">24 ساعة طوال أيام الأسبوع</span></p>
+          <p><i class="fas fa-phone"></i> <span data-key="footer_phone">+852 9876 5432</span></p>
+          <p><i class="fas fa-envelope"></i> <span data-key="footer_email">info@lovinghomes.hk</span></p>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p><span data-key="footer_copyright">جميع الحقوق محفوظة © 2026 LOVING HOMES</span> | <span data-key="footer_design">تصميم وتطوير بواسطة فريق LOVING HOMES</span></p>
+      </div>
+    </footer>
+
+    <div class="attribution">
+      <p><i class="fas fa-universal-access"></i> <span data-key="attribution_text">واجهة متاحة</span> · تباين عالٍ · تصميم متجاوب</p>
+      <p><i class="fas fa-map-pin"></i> <span data-key="footer_address_short">هونج كونج — حي الغابات</span> · 24 <span data-key="hours">ساعة</span>: +852 9876 5432</p>
+    </div>
+  </div>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox" id="lightbox" onclick="closeLightbox()">
+    <span class="lightbox-close" onclick="closeLightbox()">&times;</span>
+    <img class="lightbox-content" id="lightbox-img">
+    <div class="lightbox-caption" id="lightbox-caption"></div>
+  </div>
+
+  <script src="script.js"></script>
+  <script>
+    // Contact page specific script
+    document.addEventListener('DOMContentLoaded', function() {
+      // Set minimum date to today
+      const dateInput = document.getElementById('date');
+      if (dateInput) {
+        const today = new Date().toISOString().split('T')[0];
+        dateInput.setAttribute('min', today);
+      }
+      
+      // Form submission
+      const form = document.getElementById('contactForm');
+      const successMessage = document.getElementById('successMessage');
+      
+      if (form) {
+        form.addEventListener('submit', function(e) {
+          e.preventDefault();
+          
+          const name = document.getElementById('name').value;
+          const phone = document.getElementById('phone').value;
+          const email = document.getElementById('email').value;
+          const petType = document.getElementById('petType').value;
+          const date = document.getElementById('date').value;
+          const package = document.getElementById('package').value;
+          const message = document.getElementById('message').value;
+        });
+      }
+    });
+  </script>
+
+  <!-- Accessibility Panel -->
+  <div class="accessibility-panel" id="accessibilityPanel">
+    <div class="accessibility-header">
+      <h3><i class="fas fa-universal-access"></i> <span data-key="access_panel_title">إمكانية الوصول</span></h3>
+      <button class="accessibility-close" id="accessibilityClose" aria-label="إغلاق">&times;</button>
+    </div>
+    <div class="accessibility-options">
+      <div class="access-option">
+        <label><i class="fas fa-text-height"></i> <span data-key="access_font_size">حجم الخط</span></label>
+        <div class="font-size-controls">
+          <button class="font-btn" id="decreaseFont" aria-label="تصغير الخط">-</button>
+          <span id="fontSizeDisplay">100%</span>
+          <button class="font-btn" id="increaseFont" aria-label="تكبير الخط">+</button>
+        </div>
+      </div>
+      <div class="access-option">
+        <label><i class="fas fa-language"></i> <span data-key="access_language">اللغة</span></label>
+        <div class="language-toggle">
+          <button class="lang-btn active" id="langAR" data-lang="ar"><span data-key="access_lang_ar">عربي</span></button>
+          <button class="lang-btn" id="langEN" data-lang="en"><span data-key="access_lang_en">English</span></button>
+        </div>
+      </div>
+      <div class="access-option">
+        <button class="reset-btn" id="resetAccessibility">
+          <i class="fas fa-redo"></i> <span data-key="access_reset">إعادة تعيين</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
